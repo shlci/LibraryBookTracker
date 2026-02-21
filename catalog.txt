@@ -1,0 +1,5 @@
+Effective Java:Joshua Bloch:9780134685991:4
+Head First Java:Kathy Sierra:9780596009205:7
+Java Concurrency in Practice:Brian Goetz:9780321349606:6
+New Book Title:Author Name:9781234567890:5
+Thinking in Java:Bruce Eckel:9780131872486:5

@@ -1,0 +1,6 @@
+[2026-02-21T12:37:51.991866800] INVALID: "Bad Book::9781234567890:0" - MalformedBookEntryException: Empty title or author
+[2026-02-21T12:38:16.661170500] INVALID: "Title:Author:12345:3" - InvalidISBNException: ISBN must be 13 digits
+[2026-02-21T12:38:59.261109400] INVALID: "9780134685991" - DuplicateISBNException: Duplicate ISBN found
+[2026-02-21T12:39:21.024645700] INVALID: "::9781234567890:0" - MalformedBookEntryException: Empty title or author
+[2026-02-21T12:39:33.432923200] INVALID: "New Book:Author:123456789:5" - InvalidISBNException: ISBN must be 13 digits
+[2026-02-21T12:39:42.250317] INVALID: "New Book:Author:9781234567890:0" - MalformedBookEntryException: Copies must be positive
